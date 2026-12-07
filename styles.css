@@ -1,0 +1,17 @@
+/* =========================================================
+   SAMS - Student Attendance Management System Stylesheet
+   Edit colors, fonts, or print layout here in VS Code.
+   ========================================================= */
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+  }
+}
